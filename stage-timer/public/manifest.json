@@ -1,0 +1,18 @@
+{
+  "name": "Stage Timer",
+  "short_name": "StageTimer",
+  "description": "Professional stage timer application with countdown, countup, and clock modes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "orientation": "any"
+}
