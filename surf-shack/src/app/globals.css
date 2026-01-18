@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFDF5;
+  --foreground: #2D3748;
+  --coconut-cream: #FFFDF5;
+  --seafoam-glow: #D0F0E8;
+  --polaroid-sky: #B9D9EB;
+  --point-break-gold: #FFD27F;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-coconut-cream: var(--coconut-cream);
+  --color-seafoam-glow: var(--seafoam-glow);
+  --color-polaroid-sky: var(--polaroid-sky);
+  --color-point-break-gold: var(--point-break-gold);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-script: var(--font-pacifico);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Book Antiqua", Palatino, "Palatino Linotype", "Palatino LT STD", Georgia, serif;
+}
+
+.glass {
+  background: rgba(255, 253, 245, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-card {
+  background: rgba(255, 253, 245, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.sun-drenched {
+  filter: brightness(1.05) saturate(1.1) sepia(0.1);
+}
+
+.product-card-image {
+  transition: opacity 0.3s ease-in-out;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--coconut-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--polaroid-sky);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--seafoam-glow);
+}
