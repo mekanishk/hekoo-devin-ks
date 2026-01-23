@@ -1,0 +1,26 @@
+BLA Number,Proprietary Name,Proper Name,Applicant,License Type,Product Status,Exclusivity Expiration Date
+125001,HUMIRA,adalimumab,ABBVIE INC,351(a),Active,01/15/2023
+125002,ENBREL,etanercept,AMGEN INC,351(a),Active,11/30/2022
+125003,REMICADE,infliximab,JANSSEN BIOTECH,351(a),Active,09/15/2018
+125004,RITUXAN,rituximab,GENENTECH INC,351(a),Active,06/30/2019
+125005,AVASTIN,bevacizumab,GENENTECH INC,351(a),Active,07/31/2019
+125006,HERCEPTIN,trastuzumab,GENENTECH INC,351(a),Active,06/15/2019
+125007,NEULASTA,pegfilgrastim,AMGEN INC,351(a),Active,10/15/2020
+125008,EPOGEN,epoetin alfa,AMGEN INC,351(a),Active,05/20/2015
+125009,LANTUS,insulin glargine,SANOFI-AVENTIS,351(a),Active,02/28/2020
+125010,NOVOLOG,insulin aspart,NOVO NORDISK,351(a),Active,04/15/2021
+125011,KEYTRUDA,pembrolizumab,MERCK SHARP DOHME,351(a),Active,09/04/2029
+125012,OPDIVO,nivolumab,BRISTOL MYERS SQUIBB,351(a),Active,12/22/2028
+125013,STELARA,ustekinumab,JANSSEN BIOTECH,351(a),Active,09/25/2023
+125014,EYLEA,aflibercept,REGENERON PHARMA,351(a),Active,11/18/2024
+125015,XOLAIR,omalizumab,GENENTECH INC,351(a),Active,06/20/2021
+761001,ZARXIO,filgrastim-sndz,SANDOZ INC,351(k),Active,
+761002,INFLECTRA,infliximab-dyyb,PFIZER INC,351(k),Active,
+761003,RENFLEXIS,infliximab-abda,ORGANON LLC,351(k),Active,
+761004,MVASI,bevacizumab-awwb,AMGEN INC,351(k),Active,
+761005,OGIVRI,trastuzumab-dkst,MYLAN GMBH,351(k),Active,
+761006,HERZUMA,trastuzumab-pkrb,TEVA PHARMA,351(k),Active,
+761007,TRUXIMA,rituximab-abbs,TEVA PHARMA,351(k),Active,
+761008,RUXIENCE,rituximab-pvvr,PFIZER INC,351(k),Active,
+761009,HADLIMA,adalimumab-bwwd,ORGANON LLC,351(k),Active,
+761010,HYRIMOZ,adalimumab-adaz,SANDOZ INC,351(k),Active,
